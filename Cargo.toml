@@ -9,13 +9,15 @@ readme = "README.md"
 keywords = ["hygon", "csv", "dcu"]
 
 [features]
+default = ["vendored-openssl"]
 hw_tests = []
 dangerous_hw_tests = ["hw_tests"]
 network = ["dep:reqwest"]
+vendored-openssl = ["openssl/vendored"]
 
 [dependencies]
 libc = "0.2"
-openssl = { version = "0.10", features = ["vendored"] }
+openssl = "0.10"
 openssl-sys = "0.9"
 iocuddle = "0.1.1"
 static_assertions = "1.1.0"
