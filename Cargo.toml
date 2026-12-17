@@ -1,7 +1,7 @@
 [package]
 name = "csv-rs"
-version = "0.1.0"
-authors = ["fangbaoshun <fangbaoshun@hygon.cn>"]
+version = "0.1.1"
+authors = ["fangbaoshun <fangbaoshun@hygon.cn>", "Xynnn007 <xynnn@linux.alibaba.com>"]
 edition = "2021"
 description = "Library for HYGON CSV and DCU"
 license = "Apache-2.0"
